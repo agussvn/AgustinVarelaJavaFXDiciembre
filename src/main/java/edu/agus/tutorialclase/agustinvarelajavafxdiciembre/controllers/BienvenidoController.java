@@ -13,10 +13,10 @@ public class BienvenidoController {
     @FXML
     private Label lblBienvenida;
 
-
+    @Override
     public void setNavigationManager(NavigationManager manager){
         this.navigationManager=manager;
     }
-    
+
 
 }

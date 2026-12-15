@@ -18,6 +18,6 @@
     <TextField  promptText="Escriba su nombre de usuario" fx:id="txtUsuario"/>
     <Label text="Contraseña"/>
     <PasswordField promptText="Escriba aquí su contraseña" fx:id="pssField"/>
-    <Button text="Entrar" onAction="#onIrBienvenido"/>
+
 
 </VBox>

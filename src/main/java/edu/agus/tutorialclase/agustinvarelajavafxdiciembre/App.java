@@ -19,7 +19,7 @@ public class App extends Application {
         BorderPane vista = fxmlLoader.load();
 
         MainLayoutController mlc = fxmlLoader.getController();
-        NavigationManager nm = new NavigationManager(vista);
+        NavigationManager nm = new NavigationManager(vista,mlc);
         mlc.setNavigationManager(nm);
 
         nm.navegarA(ViewType.LOGIN);
