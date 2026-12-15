@@ -9,13 +9,12 @@
 <BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="edu.agus.tutorialclase.agustinvarelajavafxdiciembre.controllers.MainLayoutController">
 
     <top>
-        <VBox alignment="CENTER">
+        <VBox>
             <padding>
                 <Insets left="20.0" right="20.0"/>
             </padding>
-            <Label text="Menu"/>
-            <HBox alignment="CENTER">
-                <Button text="Login" onAction="#irALogin"/>
+            <Label alignment="TOP_LEFT" text="Menu"/>
+            <HBox alignment="TOP_RIGHT">
                 <Button text="Cerrar Sesión" onAction="#cerrarSesion"/>
             </HBox>
         </VBox>

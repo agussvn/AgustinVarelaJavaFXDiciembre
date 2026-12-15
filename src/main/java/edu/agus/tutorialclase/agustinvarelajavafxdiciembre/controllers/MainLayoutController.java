@@ -8,7 +8,6 @@ public class MainLayoutController {
 
     private NavigationManager navigationManager;
 
-    @Override
     public void setNavigationManager(NavigationManager manager){
         this.navigationManager=manager;
     }
@@ -16,8 +15,5 @@ public class MainLayoutController {
     private void cerrarSesion(){
         navigationManager.navegarA(ViewType.BIENVENIDA);
     }
-    @FXML
-    private void irALogin(){
-        navigationManager.navegarA(ViewType.LOGIN);
-    }
+
 }

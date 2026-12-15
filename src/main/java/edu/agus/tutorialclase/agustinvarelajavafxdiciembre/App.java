@@ -24,7 +24,7 @@ public class App extends Application {
 
         nm.navegarA(ViewType.LOGIN);
 
-        Scene scene = new Scene(vista,380,240);
+        Scene scene = new Scene(vista,480,340);
         stage.setScene(scene);
         stage.setTitle("Menú de Inicio de Sesión");
         stage.show();

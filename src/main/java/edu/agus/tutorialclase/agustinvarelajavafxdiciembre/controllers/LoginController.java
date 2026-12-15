@@ -15,7 +15,7 @@ public class LoginController {
     @FXML
     private TextField txtUsuario;
 
-    @Override
+
     public void setNavigationManager(NavigationManager manager){
         this.navigationManager=manager;
     }
@@ -23,6 +23,11 @@ public class LoginController {
     private void cerrarSesion(){
         navigationManager.navegarA(ViewType.BIENVENIDA);
     }
+    @FXML
+    private void onIrBienvenido(){
+        navigationManager.navegarA(ViewType.BIENVENIDA);
+    }
+
 
 
 }

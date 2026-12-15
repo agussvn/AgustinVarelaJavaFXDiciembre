@@ -3,6 +3,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
 <VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
       fx:controller="edu.agus.tutorialclase.agustinvarelajavafxdiciembre.controllers.BienvenidoController">
 
@@ -12,4 +13,5 @@
 
     <Label text="Buenos días"/>
     <Label fx:id="lblBienvenida"/>
+    <Button  alignment="TOP_RIGHT" text="Cerrar Sesión" onAction="#cerrarSesion"/>
 </VBox>
