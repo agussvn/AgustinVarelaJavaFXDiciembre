@@ -18,9 +18,13 @@ public class LoginController {
     @FXML
     private Label lblMensaje;
 
-    @Override
+
     public void setNavigationManager(NavigationManager manager){
         this.navigationManager=manager;
+    }
+    @FXML
+    private void entrar(){
+        navigationManager.navegarA(ViewType.BIENVENIDA);
     }
 
 

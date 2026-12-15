@@ -13,11 +13,13 @@
         <Insets top="20.0" bottom="20.0" left="20.0" right="20.0"/>
     </padding>
 
-    <Label text="Iniciar Sesión"/>
-    <Label text="Nombre"/>
-    <TextField  promptText="Escriba su nombre de usuario" fx:id="txtUsuario"/>
+    <Label text="Iniciar Sesión" style="-fx-font-weight: bold;"/>
+    <Label  alignment="TOP_LEFT" text="Usuario"/>
+    <TextField promptText="Escriba su nombre de usuario" fx:id="txtUsuario" maxWidth="360.0"/>
     <Label text="Contraseña"/>
-    <PasswordField promptText="Escriba aquí su contraseña" fx:id="pssField"/>
+    <PasswordField promptText="Escriba aquí su contraseña" fx:id="pssField" maxWidth="360.0"/>
+    <Button text="Entrar" onAction="#entrar"/>
+    <Label fx:id="lblMensaje" textFill="RED"/>
 
 
 </VBox>

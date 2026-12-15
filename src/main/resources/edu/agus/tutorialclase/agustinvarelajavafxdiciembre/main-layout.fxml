@@ -13,9 +13,9 @@
             <padding>
                 <Insets left="20.0" right="20.0"/>
             </padding>
-            <Label alignment="TOP_LEFT" text="Menu"/>
+            <Label alignment="TOP_LEFT" text="Portal de Acceso"/>
             <HBox alignment="TOP_RIGHT">
-                <Button text="Cerrar Sesión" onAction="#cerrarSesion"/>
+                <Button fx:id="btnCerrarSesion" text="Cerrar sesión" disable="true" onAction="#cerrarSesion"/>
             </HBox>
         </VBox>
     </top>

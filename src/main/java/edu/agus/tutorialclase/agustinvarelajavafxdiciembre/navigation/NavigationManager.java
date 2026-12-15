@@ -1,5 +1,6 @@
 package edu.agus.tutorialclase.agustinvarelajavafxdiciembre.navigation;
 
+import edu.agus.tutorialclase.agustinvarelajavafxdiciembre.controllers.BienvenidoController;
 import edu.agus.tutorialclase.agustinvarelajavafxdiciembre.controllers.MainLayoutController;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;

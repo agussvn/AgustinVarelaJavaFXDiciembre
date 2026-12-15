@@ -19,7 +19,7 @@ public class MainLayoutController {
         }
     }
 
-    @Override
+
     public void setNavigationManager(NavigationManager manager){
         this.navigationManager=manager;
     }
