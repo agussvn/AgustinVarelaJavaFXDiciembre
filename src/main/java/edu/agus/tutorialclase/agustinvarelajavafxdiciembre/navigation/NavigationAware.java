@@ -1,4 +1,5 @@
 package edu.agus.tutorialclase.agustinvarelajavafxdiciembre.navigation;
 
-public class NavigationAware {
+public interface NavigationAware {
+    void setNavigationManager(NavigationManager manager);
 }
