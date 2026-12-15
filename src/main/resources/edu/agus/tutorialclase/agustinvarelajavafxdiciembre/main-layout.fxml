@@ -13,7 +13,7 @@
             <padding>
                 <Insets left="20.0" right="20.0"/>
             </padding>
-            <Label alignment="TOP_LEFT" text="Portal de Acceso"/>
+            <Label alignment="TOP_LEFT" text="Portal de Acceso" style="-fx-font-weight: bold;"/>
             <HBox alignment="TOP_RIGHT">
                 <Button fx:id="btnCerrarSesion" text="Cerrar sesión" disable="true" onAction="#cerrarSesion"/>
             </HBox>

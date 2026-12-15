@@ -13,4 +13,5 @@
 
     <Label text="Buenos días"/>
     <Label fx:id="lblBienvenida"/>
+    <
 </VBox>
