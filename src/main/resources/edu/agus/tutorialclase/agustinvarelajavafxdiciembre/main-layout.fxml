@@ -5,6 +5,7 @@
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Button?>
 <BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="edu.agus.tutorialclase.agustinvarelajavafxdiciembre.controllers.MainLayoutController">
 
     <top>
@@ -13,7 +14,16 @@
                 <Insets left="20.0" right="20.0"/>
             </padding>
             <Label text="Menu"/>
-            <HBox 
+            <HBox alignment="CENTER">
+                <Button text="Login" onAction="#irALogin"/>
+                <Button text="Bienvenida" onAction="#irABienvenida"/>
+            </HBox>
         </VBox>
     </top>
+
+    <bottom>
+        <HBox>
+            <Label text="Control de acceso y bienvenida"/>
+        </HBox>
+    </bottom>
 </BorderPane>

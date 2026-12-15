@@ -16,4 +16,5 @@ public class BienvenidoController {
         this.navigationManager=manager;
     }
     @FXML
+
 }
