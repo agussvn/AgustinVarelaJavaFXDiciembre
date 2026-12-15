@@ -1,6 +1,7 @@
 package edu.agus.tutorialclase.agustinvarelajavafxdiciembre.controllers;
 
 import edu.agus.tutorialclase.agustinvarelajavafxdiciembre.navigation.NavigationManager;
+
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
 
@@ -15,6 +16,7 @@ public class BienvenidoController {
     public void setNavigationManager(NavigationManager manager){
         this.navigationManager=manager;
     }
-    @FXML
+
+
 
 }

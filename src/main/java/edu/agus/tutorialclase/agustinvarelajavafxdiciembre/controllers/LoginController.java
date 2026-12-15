@@ -20,12 +20,9 @@ public class LoginController {
         this.navigationManager=manager;
     }
     @FXML
-    public void initialize(){
-
-    }
-    @FXML
-    private void onIrBienvenido(){
+    private void cerrarSesion(){
         navigationManager.navegarA(ViewType.BIENVENIDA);
     }
+
 
 }

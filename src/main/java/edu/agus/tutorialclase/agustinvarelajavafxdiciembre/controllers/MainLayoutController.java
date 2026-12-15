@@ -13,7 +13,7 @@ public class MainLayoutController {
         this.navigationManager=manager;
     }
     @FXML
-    private void irABienvenida(){
+    private void cerrarSesion(){
         navigationManager.navegarA(ViewType.BIENVENIDA);
     }
     @FXML

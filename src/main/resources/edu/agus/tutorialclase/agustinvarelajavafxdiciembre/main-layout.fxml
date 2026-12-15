@@ -16,7 +16,7 @@
             <Label text="Menu"/>
             <HBox alignment="CENTER">
                 <Button text="Login" onAction="#irALogin"/>
-                <Button text="Bienvenida" onAction="#irABienvenida"/>
+                <Button text="Cerrar Sesión" onAction="#cerrarSesion"/>
             </HBox>
         </VBox>
     </top>

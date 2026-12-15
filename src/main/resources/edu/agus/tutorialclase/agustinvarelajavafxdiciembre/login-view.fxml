@@ -16,6 +16,7 @@
     <Label text="Iniciar Sesión"/>
     <PasswordField promptText="Escriba aquí su contraseña" text="Contraseña" fx:id="pssField"/>
     <TextField  text="Nombre" promptText="Escriba su nombre de usuario" fx:id="txtUsuario"/>
+    <Label text="Ha iniciado sesión"/>
     <Button text="Entrar" onAction="#onIrBienvenido"/>
 
 </VBox>
